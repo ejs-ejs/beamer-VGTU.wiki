@@ -2,4 +2,4 @@ As background image is static one and differs for different languages, the langu
 * **en** for English
 * **lt** for Lithuanian
 
-How to specify [Language and colour](Language and acolours)
+How to specify [Language and colour](Language and colour)
