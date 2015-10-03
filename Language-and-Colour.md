@@ -21,3 +21,5 @@ For the grey background and Lithuanian language use one of:
 
 For the grey background and English language use:
 * `\usecolortheme[**en**,**grey**]{VGTU}`
+
+What are other [colours defined in the style](Colours)
