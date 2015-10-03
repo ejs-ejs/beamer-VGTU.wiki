@@ -9,7 +9,7 @@ The theme provides 3 colour variants:
 * gray
 
 How to 
-*[select colour theme](Colour theme)
-*[select language](Languages)
-*[specify colour and language](Colour and language)
-*[use theme-defined colours](Colours)
+* [select colour theme](Colour theme)
+* [select language](Languages)
+* [specify colour and language](Colour and language)
+* [use theme-defined colours](Colours)
