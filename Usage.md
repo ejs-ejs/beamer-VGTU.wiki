@@ -1,9 +1,7 @@
 ## Invocation
 This code is usually enough to produce slides:
-`\documentclass{beamer}
-
-\usetheme{VGTU}
-`
+`\documentclass{beamer}`
+`\usetheme{VGTU}`
 
 The theme provides 3 colour variants:
 * white (default)
@@ -11,10 +9,10 @@ The theme provides 3 colour variants:
 * gray
 
 You can select any colout theme with
-`\usecolortheme[blue]{VGTU}
-\usecolortheme[gray]{VGTU}
-\usecolortheme[white]{VGTU}
-\usecolortheme{VGTU}  % white is the default`
+`\usecolortheme[blue]{VGTU}`
+`\usecolortheme[gray]{VGTU}`
+`\usecolortheme[white]{VGTU}`
+`\usecolortheme{VGTU}  % white is the default`
 
 As background image is static one and differs for different languages, the language from the list below should be selected. Lithuanian is the default:
 * **en** for English
