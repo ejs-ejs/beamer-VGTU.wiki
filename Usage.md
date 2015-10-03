@@ -1,7 +1,9 @@
 ## Invocation
 This code is usually enough to produce slides:
 `\documentclass{beamer}
-\usetheme{VGTU}`
+
+\usetheme{VGTU}
+`
 
 The theme provides 3 colour variants:
 * white (default)
