@@ -9,4 +9,4 @@ You can select any colout theme with
 `\usecolortheme[white]{VGTU}`
 `\usecolortheme{VGTU}  % white is the default`
 
-Next: [Use in different languages](#Languages)
+Next: [Use in different languages](Languages)
