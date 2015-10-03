@@ -8,4 +8,4 @@ The theme provides 3 colour variants:
 * blue
 * gray
 
-How to [select colour theme](Colours)
+How to [select colour theme](Colour theme)
