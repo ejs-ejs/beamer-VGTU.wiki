@@ -4,4 +4,4 @@ This hub contains [Beamer](https://bitbucket.org/rivanvx/beamer/wiki/Home) class
 
 This is an uncomplete hack, as the style is presented as Power Point template files.
 
-Feel free to commit.
+Refer the [Usage](Usage) on how to start and feel free to commit.
