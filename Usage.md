@@ -11,5 +11,5 @@ The theme provides 3 colour variants:
 How to 
 * [select colour theme](Colour theme)
 * [select language](Languages)
-* [specify colour and language](Colour and language)
+* [specify colour and language](Language and colour and)
 * [use theme-defined colours](Colours)
