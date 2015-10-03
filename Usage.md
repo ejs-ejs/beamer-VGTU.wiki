@@ -52,3 +52,8 @@ The theme defines specific colours, as defined in the Style book:
 * VGTUolive as RGB values 155,187,88
 * VGTUmagenta as RGB values 128,100,161
 * VGTUpaleBlue as RGB values 79,129,188
+
+You can use these colour specifications whenever a colour value is required, like 
+`\setbeamercolor*{palette sidebar primary}{bg=VGTUblue!10}`
+
+Happy hacking.
