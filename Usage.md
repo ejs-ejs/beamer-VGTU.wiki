@@ -13,3 +13,4 @@ How to
 * [select language](Languages)
 * [specify colour and language](Language and colour)
 * [use theme-defined colours](Colours)
+* [create title page](Title page)
