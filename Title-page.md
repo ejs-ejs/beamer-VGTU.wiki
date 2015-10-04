@@ -1,10 +1,10 @@
 The title page is the derivative from the base theme (Dresden, as I recall).
-Title page uses centered logo, while the logo on other pages is in the upper left corner.
+Title page uses centered layout for the logo, while the logo on other pages is in the upper left corner.
 
 The following environments are available for the title page:
 
 * \title
-* \autohor
+* \author
 * \institute
 * \date
 
